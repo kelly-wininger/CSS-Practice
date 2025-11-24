@@ -1,0 +1,232 @@
+* {
+  text-align: left;
+  font-family: tahoma;
+}
+
+p {
+  text-align: left;
+  color: rgb(255, 255, 255)
+
+;
+}
+#para1 {
+  text-align: left;
+  color: #ffffff;
+}
+#para2 {
+  text-align: left;
+  color: hsl(0, 0%, 100%)
+;
+}
+#para3 {
+  text-align: left;
+  color: rgb(255, 255, 255)
+}
+div {
+  background-color: rgb(255, 255, 255);
+  width: 300px;
+  border: 15px solid rgb(201, 139, 99);
+  padding: 50px;
+  margin: 20px;
+  font-family: tahoma;
+  color: #795541;
+}
+ 
+body {
+  background-image: url("img/light-brown-color-solid-background-1920x1080.png");
+}
+
+div {
+  background-color: rgb(255, 255, 255);
+  width: 300px;
+  border: 15px solid rgb(255, 255, 255);
+  padding: 50px;
+  margin: 20px;
+  font-family: tahoma;
+  color: #795541;
+}
+#para1 {
+  border-style: solid;
+  border-color: rgb(255, 255, 255);
+}
+#para2 {
+  border-style: dotted;
+  border-color: rgb(255, 255, 255);
+}
+#para3 {
+  border-style: dashed;
+  border-color: rgb(255, 255, 255);
+} 
+
+#para4 {
+  border: 1px solid rgb(255, 255, 255);
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+  background-color: rgb(109, 81, 63);
+}
+
+#para5 {
+  border: 1px solid rgb(255, 255, 255);
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+  background-color: rgb(109, 81, 63);
+}
+
+#para6 {
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+} 
+
+#para7 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+}
+
+#para8 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+}
+
+#para9 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+} 
+
+#para10 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+}
+#para11 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+} 
+#para12 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+}
+#para13 {
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: rgb(109, 81, 63);
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(201, 132, 104);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #969696;
+}
+
+ul li a.active {
+  background-color: #ffedd3;
+}
+
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+ .dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 130px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
